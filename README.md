@@ -36,10 +36,12 @@ I'm a Software Engineer who has shipped multiple **live, production-deployed** s
   - AI features: multi-turn triage chatbot, medical report summarization, structured clinical notes, and a RAG-based clinical search pipeline (FAISS + LLM) with OCR document ingestion.
   - Stack: **FastAPI**, **React/TypeScript**, **PostgreSQL**, **Redis**, **Docker Compose** — deployed to production on Vercel, Railway, and Supabase.
 
-- **[Full-Stack Credit Card Fraud Detection System](https://github.com/ather8/Fraud_Detection_System)**
-  - End-to-end fraud detection platform pairing an unsupervised **Isolation Forest** model with a real-time scoring API and analyst-facing dashboard.
-  - **FastAPI** backend scores transactions on demand and persists flagged events to a **PostgreSQL** Incident Log for auditing.
-  - **React + Vite + Tailwind + shadcn/ui** dashboard for live monitoring and incident triage; fully containerized with **Docker Compose**.
+- **[FraudWatch AI — Credit Card Fraud Detection System](https://github.com/ather8/Fraud_Detection_System)**
+  - End-to-end fraud detection platform: a supervised **XGBoost** model as the primary signal plus an **Isolation Forest** as a secondary anomaly score, served through **ONNX Runtime** behind a **FastAPI** backend. Trained on the 284K-transaction ULB dataset (0.17% fraud) with class weighting and a time-based split to avoid leakage.
+  - **Results:** PR-AUC 0.81 on a held-out test set of 142K transactions; deployed threshold tuned to **~85% precision / ~75% recall**.
+  - JWT-authenticated scoring API, **WebSocket** live scoring feed, and every prediction persisted to a **PostgreSQL** log for auditing.
+  - **Engineering quality:** pytest suite (auth, prediction, audit-log tests) and **GitHub Actions CI** running ruff, pytest, frontend lint/build and Docker image build on every push; pinned dependencies for reproducible model serving.
+  - **React + TypeScript + Vite + Tailwind** analyst dashboard; fully containerized with **Docker Compose**.
 
 - **[Game Hub — Game Discovery Web App](https://github.com/ather8/game-hub)** — [🔗 Live Demo](https://game-hub-six-tau.vercel.app/)
   - Responsive, production-deployed web app for discovering games, with dynamic filtering, search, sorting, and platform/genre browsing.
