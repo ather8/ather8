@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.png" alt="Ather Sayed, AI Engineer. RAG, LLM agents and applied AI." width="100%">
+  <img src="header.png" alt="Ather Sayed, AI Engineer. RAG, LLM agents and applied AI." width="100%">
 </p>
 
 AI Specialist Intern at Memphis Tours, based in Cairo. I build retrieval-augmented and agentic applications, and the full-stack systems around them.
